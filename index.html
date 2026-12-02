@@ -244,8 +244,10 @@ footer .in { display: grid; gap: 16px; }
 }
 </style>
 <style>html,body{margin:0;padding:0}img{max-width:100%}</style>
+<link rel="stylesheet" href="css/experiencia.css">
 </head>
 <body>
+<a class="nq-skip" href="#inicio">Saltar al contenido</a>
 <header class="top">
   <div class="in">
     <a href="#inicio" aria-label="NEUROQUO, inicio">
@@ -262,10 +264,21 @@ footer .in { display: grid; gap: 16px; }
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
+    <details class="nq-mobile"><summary>Menú</summary><nav aria-label="Secciones en móvil">
+      <ul>
+        <li><a href="#vida-real">Del hospital a la vida</a></li>
+        <li><a href="#ecosistema">Ecosistema</a></li>
+        <li><a href="#experience">Experience 2027</a></li>
+        <li><a href="#sede">Sede</a></li>
+        <li><a href="#independencia">Independencia</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav></details>
   </div>
+  <div class="nq-progress" aria-hidden="true"></div>
 </header>
 
-<main id="inicio">
+<main id="inicio" tabindex="-1">
   <section class="hero">
     <svg class="hero-wave" viewBox="0 0 560 420" aria-hidden="true">
       <defs>
@@ -282,9 +295,10 @@ footer .in { display: grid; gap: 16px; }
       <blockquote>«Una persona con una discapacidad de origen neurológico no tiene un problema médico, terapéutico o técnico. <em>Tiene una vida que ha cambiado.</em>»</blockquote>
       <p class="lede">NEUROQUO conecta medicina, terapias, cuidados, ortopedia técnica, tecnología e investigación alrededor de lo que de verdad importa: la autonomía y la participación de la persona fuera del centro sanitario.</p>
       <div class="hero-meta">
-        <a class="btn solid" href="#experience">NEUROQUO Experience · 24 de septiembre de 2027</a>
+        <a class="btn solid" href="#experience">Explorar Experience 2027</a>
         <a class="btn" href="#ecosistema">Qué es NEUROQUO</a>
       </div>
+      <p class="nq-hero-tag">Viernes 24 de septiembre de 2027 · Hotel H4 Cangas</p>
      </div>
      <div class="hero-foto">
       <img class="foto" src="img/portada-640.webp" srcset="img/portada-640.webp 640w, img/portada-1100.webp 1100w" sizes="(max-width: 860px) 92vw, 400px" width="640" height="795" alt="Una profesional sostiene con las dos manos la mano de un hombre en silla de ruedas, en una sala de rehabilitación luminosa." fetchpriority="high">
@@ -292,7 +306,7 @@ footer .in { display: grid; gap: 16px; }
     </div>
   </section>
 
-  <section id="vida-real">
+  <section id="vida-real" tabindex="-1">
     <div class="in">
       <div class="sec-head">
         <p class="eyebrow">Continuidad</p>
@@ -329,7 +343,7 @@ footer .in { display: grid; gap: 16px; }
     </div>
   </section>
 
-  <section id="ecosistema" style="padding-top: 0;">
+  <section id="ecosistema" tabindex="-1" style="padding-top: 0;">
     <div class="in">
       <div class="sec-head">
         <p class="eyebrow">Arquitectura</p>
@@ -371,7 +385,7 @@ footer .in { display: grid; gap: 16px; }
     </div>
   </section>
 
-  <section id="experience" class="band">
+  <section id="experience" tabindex="-1" class="band">
     <div class="in exp-foto">
       <img class="foto" src="img/experience-1100.webp" srcset="img/experience-1100.webp 1100w, img/experience-1800.webp 1800w" sizes="(max-width: 1120px) 94vw, 1088px" width="1100" height="614" alt="Un equipo de seis profesionales sanitarios de distintas disciplinas trabaja alrededor de una mesa; uno levanta una tarjeta para votar." loading="lazy">
     </div>
@@ -403,11 +417,12 @@ footer .in { display: grid; gap: 16px; }
       </div>
       <div>
         <h3 style="font-size: 1.05rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--band-muted); margin-bottom: 6px;">Cuatro mesas de decisión</h3>
-        <ol class="mesas">
-          <li><b>Comprender</b><span>¿Cómo se rehabilita a quien no siempre puede colaborar?</span></li>
-          <li><b>Sostener</b><span>Sin control de tronco y con un hombro doloroso: ¿qué sedestación necesita?</span></li>
-          <li><b>Expresarse</b><span>¿Cómo damos voz a quien entiende pero no puede hablar?</span></li>
-          <li><b>Vivir</b><span>Escaleras, un baño estrecho y pocos recursos: ¿qué hace falta para volver a casa?</span></li>
+        <p class="nq-explora">Abre las mesas para explorar las decisiones que plantea el caso.</p>
+        <ol class="mesas" role="list">
+          <li><details><summary><span class="nq-mesa-num" aria-hidden="true">01</span><span class="nq-mesa-label"><b>Comprender</b><span class="nq-mesa-question">¿Cómo se rehabilita a quien no siempre puede colaborar?</span></span><span class="nq-chevron" aria-hidden="true"></span></summary><p class="nq-mesa-body"><strong>Qué se explora:</strong> Identificar señales fiables de respuesta y acordar objetivos sin confundir la falta de respuesta con la ausencia de comprensión.</p></details></li>
+          <li><details><summary><span class="nq-mesa-num" aria-hidden="true">02</span><span class="nq-mesa-label"><b>Sostener</b><span class="nq-mesa-question">Sin control de tronco y con un hombro doloroso: ¿qué sedestación necesita?</span></span><span class="nq-chevron" aria-hidden="true"></span></summary><p class="nq-mesa-body"><strong>Qué se explora:</strong> Poner en común qué observar antes de decidir apoyos: alineación, estabilidad, comodidad y cómo cambia la participación.</p></details></li>
+          <li><details><summary><span class="nq-mesa-num" aria-hidden="true">03</span><span class="nq-mesa-label"><b>Expresarse</b><span class="nq-mesa-question">¿Cómo damos voz a quien entiende pero no puede hablar?</span></span><span class="nq-chevron" aria-hidden="true"></span></summary><p class="nq-mesa-body"><strong>Qué se explora:</strong> Explorar formas de expresar preferencias y comprobar si una señal de sí o no funciona de forma consistente.</p></details></li>
+          <li><details><summary><span class="nq-mesa-num" aria-hidden="true">04</span><span class="nq-mesa-label"><b>Vivir</b><span class="nq-mesa-question">Escaleras, un baño estrecho y pocos recursos: ¿qué hace falta para volver a casa?</span></span><span class="nq-chevron" aria-hidden="true"></span></summary><p class="nq-mesa-body"><strong>Qué se explora:</strong> Relacionar las capacidades de la persona con las barreras de casa y decidir qué adaptaciones, apoyos y entrenamiento habría que explorar.</p></details></li>
         </ol>
         <div class="formato" aria-label="Formato de la jornada">
           <span>Votación por equipos</span><span>4 LAB prácticos</span><span>Casos cruzados</span><span>Circuito Vida Real</span><span>Gran final</span>
@@ -416,7 +431,7 @@ footer .in { display: grid; gap: 16px; }
     </div>
   </section>
 
-  <section id="sede">
+  <section id="sede" tabindex="-1">
     <div class="in">
       <div class="sec-head">
         <p class="eyebrow">Sede</p>
@@ -488,7 +503,7 @@ footer .in { display: grid; gap: 16px; }
     </div>
   </section>
 
-  <section id="independencia" class="indep">
+  <section id="independencia" tabindex="-1" class="indep">
     <div class="in">
       <div class="sec-head">
         <p class="eyebrow">Credibilidad</p>
@@ -498,7 +513,7 @@ footer .in { display: grid; gap: 16px; }
       <div class="compromisos">
         <div class="compromiso"><h3>Declaración de intereses</h3><p>Ponentes, moderadores, facilitadores y dirección científica publican sus conflictos de interés.</p></div>
         <div class="compromiso"><h3>Patrocinio sin decisión</h3><p>Los patrocinadores aportan tecnología y equipamiento, pero no eligen ponentes ni revisan conclusiones. Figura en cada acuerdo.</p></div>
-        <div class="compromiso"><h3>Comparar sin marcas</h3><p>Los criterios se fijan antes de conocer el resultado. En el Circuito Vida Real, las sillas compiten sin logotipos.</p></div>
+        <div class="compromiso"><h3>Comparar sin marcas</h3><p>Los criterios se fijan antes de conocer el resultado. En el Circuito Vida Real, las sillas se comparan sin logotipos visibles y con criterios comunes.</p></div>
         <div class="compromiso"><h3>Gestión independiente</h3><p>Inscripciones, cuotas, acreditación y votaciones las lleva una secretaría técnica independiente.</p></div>
         <div class="compromiso"><h3>Voz equitativa, medida</h3><p>Se publica el tiempo de palabra de cada disciplina. Ninguna abre ni cierra los debates por defecto.</p></div>
         <div class="compromiso"><h3>Patrocinio diversificado</h3><p>Buscamos varios patrocinadores para que ninguna actividad dependa de un único financiador.</p></div>
@@ -515,7 +530,7 @@ footer .in { display: grid; gap: 16px; }
     </div>
   </section>
 
-  <section id="contacto">
+  <section id="contacto" tabindex="-1">
     <div class="in">
       <div class="sec-head">
         <p class="eyebrow">Contacto</p>
@@ -600,4 +615,5 @@ function seleccionar(b) {
 }
 </script>
 
+<script src="experiencia.js" defer></script>
 </body></html>
